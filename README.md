@@ -303,6 +303,6 @@ The web build exports statically to `dist/` (`npx expo export --platform web`) w
 
 Use this template when sharing the app with clients or reviewers:
 
-> - **Web App (Desktop & Mobile Browser)**: `https://your-project-name.vercel.app`
+> - **Web App (Desktop & Mobile Browser)**: `https://recipe-planner-app-lemon.vercel.app`
 > - **Android APK**: `https://expo.dev/accounts/kalaiyarasan-1184/projects/recipe-planner/builds/367357ee-8fde-41e9-b255-9000cb61ccb9`
 > - **Instant Access**: Open the link and tap **Try the demo** on the login screen—no sign-up required. Browse pre-loaded international recipes, plan meals for the week, auto-generate a categorized shopping list, upload recipe photos, test reminder chimes, and toggle Light/Dark themes in **Profile**.
