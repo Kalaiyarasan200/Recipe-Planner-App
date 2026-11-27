@@ -30,7 +30,8 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
+# environment files
+.env
 .env*.local
 
 # typescript
@@ -41,3 +42,6 @@ example
 # generated native folders
 /ios
 /android
+
+# Supabase CLI local temp
+supabase/.temp/

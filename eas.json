@@ -1,0 +1,45 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://joggweeinrrglevcpsqw.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpvZ2d3ZWVpbnJyZ2xldmNwc3F3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2NjU2NTgsImV4cCI6MjExMTI0MTY1OH0.mzZ9Gn97ZPAU6tKlSSavsN6T8LNSt1qp0FZRDllq6JI",
+        "EXPO_PUBLIC_DEMO_EMAIL": "demo@recipeplanner.app",
+        "EXPO_PUBLIC_DEMO_PASSWORD": "DemoRecipe2026!"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://joggweeinrrglevcpsqw.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpvZ2d3ZWVpbnJyZ2xldmNwc3F3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2NjU2NTgsImV4cCI6MjExMTI0MTY1OH0.mzZ9Gn97ZPAU6tKlSSavsN6T8LNSt1qp0FZRDllq6JI",
+        "EXPO_PUBLIC_DEMO_EMAIL": "demo@recipeplanner.app",
+        "EXPO_PUBLIC_DEMO_PASSWORD": "DemoRecipe2026!"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://joggweeinrrglevcpsqw.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpvZ2d3ZWVpbnJyZ2xldmNwc3F3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2NjU2NTgsImV4cCI6MjExMTI0MTY1OH0.mzZ9Gn97ZPAU6tKlSSavsN6T8LNSt1qp0FZRDllq6JI",
+        "EXPO_PUBLIC_DEMO_EMAIL": "demo@recipeplanner.app",
+        "EXPO_PUBLIC_DEMO_PASSWORD": "DemoRecipe2026!"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
